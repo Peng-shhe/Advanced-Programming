@@ -1,5 +1,9 @@
 # 压缩包（已解压为 Pal/ 目录，不重复提交）
 Pal.rar
+仙剑存档修改器.zip
+
+# 根目录实验用存档副本（真实存档在 Pal/Pal/pal/ 下）
+/2.RPG
 
 # Python 缓存
 __pycache__/
