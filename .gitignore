@@ -13,3 +13,6 @@ winhex/
 
 # 修改器自动备份的存档
 *.bak
+
+# 爬虫运行产物（HTML/封面，可随时重新抓取）
+crewler/html/
